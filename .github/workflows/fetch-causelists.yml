@@ -1,0 +1,40 @@
+name: Fetch DHC Cause Lists
+
+on:
+  schedule:
+    # Every hour 4:30 PM - 10:30 PM IST (11:00 - 17:00 UTC) + 8:30 AM IST (03:00 UTC), Mon-Sat
+    - cron: '0 3,11,12,13,14,15,16,17 * * 1-6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 pymupdf
+
+      - name: Fetch and parse Delhi High Court cause lists
+        run: python scripts/fetch_dhc_causelists.py
+
+      - name: Commit updated cause list index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update DHC cause list index ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          else
+            echo "No new cause lists found."
+          fi
