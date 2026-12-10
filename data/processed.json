@@ -39,10 +39,20 @@
     "date": "2026-12-09",
     "title": "Cause List of Sitting of Benches for 09.12.2026"
   },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/c_11122026.pdf": {
+    "case_count": 6205,
+    "date": "2026-12-11",
+    "title": "Cause List of Sitting of Benches for 11.12.2026"
+  },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_adv_list_10.12.2026.pdf": {
     "case_count": 5967,
     "date": "2026-12-10",
     "title": "ADVANCE CAUSE LIST OF CASES FOR 10.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_adv_list_14.12.2026.pdf": {
+    "case_count": 6229,
+    "date": "2026-12-14",
+    "title": "ADVANCE CAUSE LIST OF CASES FOR 14.12.2026"
   },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_advance_07122026.pdf": {
     "case_count": 6120,
@@ -89,6 +99,11 @@
     "date": "2026-12-10",
     "title": "Supplementary Cause List-1 of Sitting of Benches for 10.12.2026"
   },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_targed_11122026.pdf": {
+    "case_count": 277,
+    "date": "2026-12-11",
+    "title": "Old Targeted Matters for 11.12.2026"
+  },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_targetted_04122026.pdf": {
     "case_count": 280,
     "date": "2026-12-04",
@@ -113,6 +128,11 @@
     "case_count": 280,
     "date": "2026-12-10",
     "title": "Old Targeted Matters for 10.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/corrigendum_11122026.pdf": {
+    "case_count": 6,
+    "date": "2026-12-11",
+    "title": "Corrigendum of Pronouncement of judgment for 11.12.2026"
   },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/db-ii_note_for_04.12.2026.pdf": {
     "case_count": 0,
@@ -149,6 +169,16 @@
     "date": "2026-12-10",
     "title": "CORRIGENDUM / DELETION NOTE FOR 10.12.2026"
   },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/deletion_note_11.12.2026.pdf": {
+    "case_count": 7,
+    "date": "2026-12-11",
+    "title": "Deletion Note for 11.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/dh_final_11.12.pdf": {
+    "case_count": 52,
+    "date": "2026-12-11",
+    "title": "Supplementary Cause List-2 of Sitting of Benches for 11.12.2026"
+  },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/dh_supply.pdf": {
     "case_count": 3,
     "date": "2026-12-07",
@@ -174,6 +204,11 @@
     "date": "2026-12-10",
     "title": "FINAL MATTERS (ORIGINAL SIDE) CAUSE LIST FOR 10.12.2026"
   },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/finals_11.12.2026.pdf": {
+    "case_count": 113,
+    "date": "2026-12-11",
+    "title": "FINAL MATTERS (ORIGINAL SIDE) CAUSE LIST FOR 11.12.2026"
+  },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/j_07122026.pdf": {
     "case_count": 16,
     "date": "2026-12-07",
@@ -183,6 +218,11 @@
     "case_count": 21,
     "date": "2026-12-09",
     "title": "Pronouncement of Judgement on 09.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/j_11122026.pdf": {
+    "case_count": 10,
+    "date": "2026-12-11",
+    "title": "Pronouncement of Judgement on 11.12.2026"
   },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/j_ud-09122026.odtt.pdf": {
     "case_count": 6,
@@ -274,10 +314,20 @@
     "date": "2026-12-09",
     "title": "Supplementary Cause List-1 of Sitting of Benches for 09.12.2026"
   },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/new_c_11122026.pdf": {
+    "case_count": 214,
+    "date": "2026-12-11",
+    "title": "Supplementary Cause List-1 of Sitting of Benches for 11.12.2026"
+  },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/new_jud_04122026.pdf": {
     "case_count": 12,
     "date": "2026-12-04",
     "title": "Supplementary Pronouncement-1 of Judgment on 04.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/new_jud_11122026.pdf": {
+    "case_count": 2,
+    "date": "2026-12-11",
+    "title": "Supplementary Pronouncement-1 of Judgment on 11.12.2026"
   },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/pla_07.12.2026.pdf": {
     "case_count": 4,
@@ -298,6 +348,11 @@
     "case_count": 4,
     "date": "2026-12-10",
     "title": "Pre Lok Adalat Cause List for 10.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/pla_11.12.2026.pdf": {
+    "case_count": 7,
+    "date": "2026-12-11",
+    "title": "Pre Lok Adalat Cause List for 11.12.2026"
   },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/pro._05.12.2026.pdf": {
     "case_count": 1,
@@ -328,6 +383,11 @@
     "case_count": 562,
     "date": "2026-12-10",
     "title": "REGULAR MATTERS CAUSE LIST FOR 10.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/rl11122026.pdf": {
+    "case_count": 442,
+    "date": "2026-12-11",
+    "title": "REGULAR MATTERS CAUSE LIST FOR 11.12.2026"
   },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/rohit_03_suppl_10.12.2026.pdf": {
     "case_count": 42,
