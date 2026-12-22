@@ -44,6 +44,11 @@
     "date": "2026-12-21",
     "title": "Supplementary Cause List-11 of Sitting of Benches for 21.12.2026"
   },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/23-12-1-2026-supply.pdf": {
+    "case_count": 7,
+    "date": "2026-12-23",
+    "title": "Supplementary Cause List-3 of Sitting of Benches for 23.12.2026"
+  },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/again_c_22122026.pdf": {
     "case_count": 159,
     "date": "2026-12-22",
@@ -249,6 +254,11 @@
     "date": "2026-12-18",
     "title": "Supplementary Cause List-1 of Sitting of Benches for 18.12.2026"
   },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_sup_1_23.12.2026.pdf": {
+    "case_count": 201,
+    "date": "2026-12-23",
+    "title": "Supplementary Cause List-1 of Sitting of Benches for 23.12.2026"
+  },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_targed_11122026.pdf": {
     "case_count": 277,
     "date": "2026-12-11",
@@ -413,6 +423,21 @@
     "case_count": 0,
     "date": "2026-12-22",
     "title": "DELETION NOTE-01 FOR 22.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/deletion_note_22122026_1.pdf": {
+    "case_count": 0,
+    "date": "2026-12-22",
+    "title": "CORRIGENDUM NOTE -01 FOR 22.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/deletion_note_23122026-1.pdf": {
+    "case_count": 1,
+    "date": "2026-12-23",
+    "title": "CORRIGENDUM / DELETION NOTE -01 FOR 23.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/deletion_note_23122026.pdf": {
+    "case_count": 1,
+    "date": "2026-12-23",
+    "title": "DELETION NOTE FOR 23.12.2026"
   },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/dh_final_11.12.pdf": {
     "case_count": 52,
@@ -1253,5 +1278,10 @@
     "case_count": 131,
     "date": "2026-12-16",
     "title": "Supplementary Cause List-2 of Sitting of Benches for 16.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/w.p._1153.2026_pronouncement_parcha.pdf": {
+    "case_count": 3,
+    "date": "2026-12-23",
+    "title": "Supplementary Pronouncement-2 of Judgment on 23.12.2026"
   }
 }
