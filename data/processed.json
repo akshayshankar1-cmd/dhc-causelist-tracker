@@ -244,6 +244,11 @@
     "date": "2026-12-23",
     "title": "Cause List of Sitting of Benches for 23.12.2026"
   },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_30.12.2026.pdf": {
+    "case_count": 206,
+    "date": "2026-12-30",
+    "title": "Cause List of Sitting of Benches for 30.12.2026"
+  },
   "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_sup_1_08.12.2026.pdf": {
     "case_count": 131,
     "date": "2026-12-08",
@@ -1473,5 +1478,10 @@
     "case_count": 3,
     "date": "2026-12-23",
     "title": "Supplementary Pronouncement-2 of Judgment on 23.12.2026"
+  },
+  "https://delhihighcourt.nic.in/files/2026-12/cause-list/winter_vacation_30._12._2026.pdf": {
+    "case_count": 0,
+    "date": "2026-12-30",
+    "title": "Supplementary Cause List-1 of Sitting of Benches for 30.12.2026"
   }
 }
